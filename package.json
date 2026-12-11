@@ -12,7 +12,8 @@
     "install:linux": "sh linux/install.sh",
     "uninstall:linux": "sh linux/uninstall.sh",
     "dist": "electron-builder --publish never",
-    "dist:win": "electron-builder --win --publish never"
+    "dist:win": "electron-builder --win --publish never",
+    "test": "node --test"
   },
   "devDependencies": {
     "electron": "^45.4.1",
