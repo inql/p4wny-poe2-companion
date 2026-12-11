@@ -48,6 +48,13 @@ Notes:
 - Settings live in `~/.config/P4wny PoE2 Companion`.
 - Hardware acceleration is off on Linux: the Chromium GPU sandbox crashes on the NVIDIA gbm libs.
 
+## Build tab (local builds)
+Shows your own builds from `.build` files (JSON, one file per act), nothing online.
+- Default folder: `~/Documents/poe` (Windows: `Documents\poe`). One sub-folder per build. Change it with 📁.
+- Stage buttons per file; ● marks the stage for your current act (from the Campaign tab).
+- Skills with their supports, gear with mods (click to expand). Items and gems above your level are dimmed and show the level they start at.
+- The files are read again each time you open the tab, so edits show up right away.
+
 ## Price check
 Hover an item in Path of Exile 2 and press **Ctrl+D** (change it under ⚙ → Hotkeys). The companion presses Ctrl+C for you, reads the item text the game copies, and searches the official trade site (pathofexile.com/trade2). A popup shows:
 - **Worth about**: a fair price from the cheapest listings (poe.ninja's exchange price for currency-like items)
