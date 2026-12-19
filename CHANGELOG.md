@@ -1,5 +1,12 @@
 # Changelog
 
+
+## 0.13.0
+- **Campaign: Acts V and VI (PoE2 1.0)** with every zone in order, area levels, required and optional bosses, and all permanent rewards: Act V gives 4 Weapon Set Passive Skill Points (Thrax and Armando), +40 Spirit (Gemcrust Skull, Blighted Crypt) and 5% maximum Life (Mysterious Vial); Act VI gives 4 more (Oriana and Doryani in the Ziggurat Refuge). Includes the Eternal Pantheon statue-puzzle solution and side-area tips.
+- The Interludes are gone (1.0 removed them).
+- Zone names and area IDs (G5_ / G6_) checked against a real 1.0 game log, so tracking and the act timer follow you through Acts 5 and 6.
+- Speedrun timer finishes when you reach the Ziggurat Refuge after the Beast (or your first map), and a manual start begins in the act you're in.
+
 ## Unreleased
 - **Linux support** (Steam / Proton): finds Client.txt in every Steam library (native and Flatpak), price check presses Ctrl+C with ydotool or xdotool, runs under XWayland so hotkeys, always-on-top and click-through work over the game. `linux/run.sh` runs from source; `linux/install.sh` adds a menu entry.
 - **Release builds with electron-builder**: `npm run dist:win` makes `P4wny-PoE2-Companion-win64.zip` (same name as before), `npm run dist:linux` makes `P4wny-PoE2-Companion-linux-x64.tar.gz`. A GitHub Actions workflow checks the code on every push and, on a published release, builds both on Windows and Linux runners and attaches them. The update button on Linux opens the tarball (or the release page).
